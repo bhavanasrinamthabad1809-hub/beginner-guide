@@ -1,0 +1,27 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    min-height: 100vh;
+    background-color: #fff7e9;
+
+ background-image:
+   linear-gradient(
+    rgba(255, 150, 0.18) 1px,
+    transparent 1px
+   ),
+   linear-gradient(
+    90deg,
+    rgba(255, 150, 130, 0.18)1px
+    transparent 1px
+   );
+ background-size: 55px 55px;
+
+ font-family: Arial,  sans-serif;
+ overflow-x: hidden;
+}
+
