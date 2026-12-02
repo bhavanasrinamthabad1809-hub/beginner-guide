@@ -88,3 +88,64 @@ body {
 
 }
 
+@keyframes slideEnter {
+  from {
+    opacity: 0;
+    transform: translate(35px)
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.navigation {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-top: 25px;
+}
+
+.navigation button {
+  background: #d92350;
+  color: #fff7e9;
+
+  border: none;
+  border-radius: 30px;
+
+  padding: 13px 25px;
+  font-weight: bold;
+
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.navigation button:hover {
+ background: #a81739;
+ transform: translateY(-3px);
+}
+
+.navigation span {
+  color: #c51d43;
+  font-weight: bold;
+}
+
+
+footer {
+  color: #c51d43;
+  font-weight: bold;
+  letter-spacing: 3px;
+
+  margin-top: 40px;
+}
+
+
+
+
+
+
+
+
