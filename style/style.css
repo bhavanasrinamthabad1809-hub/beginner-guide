@@ -70,23 +70,29 @@ body {
 
 .slide-container {
   width: 100%;
+  max-width: 950px;
+
+  aspect-ratio: 16/9;
+
   overflow: hidden;
+
   border: 3px solid #d92350;
   border-radius: 12px;
+
   background: white;
 
-  box-shadow: 0 9x 0 #8e1730;
-
+  box-shadow: 0 9px 0 #a81739;
 }
 
-.slide-container img {
+.slide-container iframe {
   width: 100%;
-  height: auto;
+  height: 100%;
+
   display: block;
 
-  animation: slideEnter 0.5 ease;
-
+  border: none;
 }
+
 
 @keyframes slideEnter {
   from {
