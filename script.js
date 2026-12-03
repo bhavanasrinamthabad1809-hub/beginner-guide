@@ -55,3 +55,44 @@ previousButton.addEventListener("click", function () {
 
 
 showSlide();
+
+const stickers = document.querySelectorAll(".sticker");
+
+stickers.forEach((sticker) {
+
+    let isDragging = false;
+
+    let startX;
+    let startY;
+
+    let originalX;
+    let originalY;
+
+    sticker.addEventListener( "pointerdown",(Event)  {
+
+        isDragging = true;
+
+        startX = Event.clientX;
+        startY = Event.clientY;
+
+        originalX = sticker.offsetLeft;
+        originalY = sticker.offsetTop;
+
+        sticker.style.cursor = "grabbing";
+        sticker.style.zIndex = 10;
+
+         sticker.setPointerCapture(Event.pointerId);
+
+    }
+}
+
+
+
+
+
+
+
+
+
+
+

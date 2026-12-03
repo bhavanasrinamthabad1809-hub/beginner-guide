@@ -165,9 +165,8 @@ footer {
 }
 
 .sticker {
-  
+
   position: absolute;
-  width: 60px;
   height: auto;
   cursor: grab;
   z-index: 3;
@@ -176,5 +175,44 @@ footer {
   transition: transform 0.2s ease;
 
 }
+
+.sticker:hover{
+  transform: scale(1.15) rotate(5deg);
+}
+
+
+.sticker-one {
+  top: 12;
+  left: 8;
+  transform: rotate(-12deg);
+}
+
+.sticker-two {
+  top: 20%;
+  right: 9%;
+  transform: rotate(10deg);
+
+}
+
+.sticker-three {
+  bottom: 12%;
+  left: 13%;
+  transform: rotate(8deg);
+}
+
+.sticker-one {
+    width: 85px;
+}
+
+.sticker-two {
+    width: 65px;
+}
+
+.sticker-three {
+    width: 95px;
+}
+
+
+
 
 
