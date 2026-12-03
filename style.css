@@ -148,10 +148,33 @@ footer {
   margin-top: 40px;
 }
 
+.guide-stage {
+  position: relative;
+  width: 100%;
+  max-height: 600px;
 
+  display: flex;
+  justify-content: center;
+  align-content: center;
 
+}
 
+.slide-container {
+  position: relative;
+  z-index: 2;
+}
 
+.sticker {
+  
+  position: absolute;
+  width: 60px;
+  height: auto;
+  cursor: grab;
+  z-index: 3;
+  user-select: none;
+  touch-action: none;
+  transition: transform 0.2s ease;
 
+}
 
 
