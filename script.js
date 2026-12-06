@@ -2,10 +2,31 @@ const slides = [
 
     "slides/slide1.pdf",
     "slides/slide2.pdf",
-    "slides/slide3.pdf",
+    "slides/slide 3.pdf",
     "slides/slide 4.pdf",
     "slides/slide 5.pdf",
-    "slides/slide 6.pdf"
+    "slides/slide 6.pdf",
+    "slides/slide 7.pdf",
+    "slides/slide 8.pdf",
+    "slides/Slide9.pdf",
+    "slides/slide18.pdf",
+    "slides/slide10.pdf",
+    "slides/slide11.pdf",
+    "slides/slide12.pdf",
+    "slides/slide13.pdf",
+    "slides/slide14.pdf",
+    "slides/slide16.pdf",
+    "slides/slide17.pdf",
+    "slides/slide20 (1).pdf",
+    "slides/slide21.pdf",
+    "slides/slide19.pdf",
+    "slides/slide15 .pdf",
+    "slides/slide25.pdf",
+    "slides/slide22.pdf",
+    "slides/slide23.pdf",
+    "slides/slide24.pdf",
+    "slides/slide26.pdf",
+    "slides/slide27 (1).pdf"
 ]
 
 
@@ -55,44 +76,4 @@ previousButton.addEventListener("click", function () {
 
 
 showSlide();
-
-const stickers = document.querySelectorAll(".sticker");
-
-stickers.forEach((sticker) {
-
-    let isDragging = false;
-
-    let startX;
-    let startY;
-
-    let originalX;
-    let originalY;
-
-    sticker.addEventListener( "pointerdown",(Event)  {
-
-        isDragging = true;
-
-        startX = Event.clientX;
-        startY = Event.clientY;
-
-        originalX = sticker.offsetLeft;
-        originalY = sticker.offsetTop;
-
-        sticker.style.cursor = "grabbing";
-        sticker.style.zIndex = 10;
-
-         sticker.setPointerCapture(Event.pointerId);
-
-    }
-}
-
-
-
-
-
-
-
-
-
-
 

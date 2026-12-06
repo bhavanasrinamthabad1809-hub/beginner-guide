@@ -182,8 +182,8 @@ footer {
 
 
 .sticker-one {
-  top: 12;
-  left: 8;
+  top: 80%;
+  left: 8%;
   transform: rotate(-12deg);
 }
 
@@ -195,24 +195,22 @@ footer {
 }
 
 .sticker-three {
-  bottom: 12%;
-  left: 13%;
+  bottom: 50%;
+  left: 7%;
   transform: rotate(8deg);
 }
 
 .sticker-one {
-    width: 85px;
+    width: 110px;
 }
 
 .sticker-two {
-    width: 65px;
+    width: 110px;
 }
 
 .sticker-three {
-    width: 95px;
+    width: 110px;
 }
-
-
 
 
 
