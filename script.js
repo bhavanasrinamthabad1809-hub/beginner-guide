@@ -1,3 +1,24 @@
+
+const startButton = document.getElementById("startButton");
+const welcomeScreen = document.getElementById("welcomeScreen");
+const videoSection = document.getElementById("videoSection");
+const introVideo = document.getElementById("introVideo");
+
+startButton.addEventListener("click", function () {
+
+    console.log("START button clicked!");
+
+    welcomeScreen.classList.add("hidden");
+    videoSection.classList.remove("hidden");
+
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/glOVVP-1Fsc?si=cNP_XaPhzdWfYCDh" 
+    title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; 
+    picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"
+     allowfullscreen></iframe>
+
+});
+
+
 const slides = [
 
     "slides/slide1.pdf",
@@ -77,4 +98,5 @@ previousButton.addEventListener("click", function () {
 
 
 showSlide();
+
 
