@@ -48,3 +48,30 @@
 #skipButton {
     margin-top: 15px;
 }
+
+
+.images {
+    position: absolute;
+    width: 150px;
+    height: auto;
+}
+
+.one {
+    top: 100%;
+    left: 400%;
+}
+
+.two {
+    top: 10%;
+    right: 12%;
+}
+
+.three {
+    bottom: 10%;
+    left: 12%;
+}
+
+.four {
+    bottom: 10%;
+    right: 12%;
+}
