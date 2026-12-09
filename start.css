@@ -1,5 +1,6 @@
 
 
+
 .hidden {
     display: none !important;
 }
@@ -50,28 +51,27 @@
 }
 
 
-.images {
+.images img {
     position: absolute;
     width: 150px;
-    height: auto;
 }
 
 .one {
-    top: 100%;
-    left: 400%;
+    top: 8%;
+    left: 3%;
 }
 
 .two {
-    top: 10%;
-    right: 12%;
+    top: 42%;
+    right: 8%;
 }
 
 .three {
-    bottom: 10%;
-    left: 12%;
+    bottom: 5%;
+    left: 15%;
 }
 
 .four {
-    bottom: 10%;
-    right: 12%;
+    bottom: 8%;
+    right: 4%;
 }

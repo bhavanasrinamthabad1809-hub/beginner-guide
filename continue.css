@@ -44,3 +44,26 @@
     left: 60px;
 }
 
+.stickers {
+    position: absolute;
+    width: 150px;
+}
+.one {
+    top: 8%;
+    left: 3%;
+}
+
+.two {
+    top: 42%;
+    right: 8%;
+}
+
+.three {
+    bottom: 5%;
+    left: 15%;
+}
+
+.four {
+    bottom: 8%;
+    right: 4%;
+}
