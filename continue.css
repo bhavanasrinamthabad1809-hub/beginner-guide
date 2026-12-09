@@ -101,3 +101,26 @@ html, body {
   transform: rotate(var(--r, 0deg)) scale(1.15);
   filter: drop-shadow(0 8px 10px rgba(0, 0, 0, 0.3));
 }
+
+
+#yep {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    z-index: 10;
+    pointer-events: auto;
+
+    background: #e94d9e;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#yep:hover {
+    background: #bd3535;
+    transform: scale(1.05);
+}

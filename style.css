@@ -1,4 +1,16 @@
 
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;              
+  background-color: #fbfdfc;
+  background-image:
+   linear-gradient(#cfeee6 1px, transparent 1px),
+   linear-gradient(90deg, #cfeee6 1px, transparent 1px);
+  background-size: 24px 24px;    
+}
+
+
 .website {
   position: relative;
   z-index: 2;
@@ -86,7 +98,7 @@
   justify-content: space-between;
   align-items: center;
 
-  margin-top: 25px;
+  margin-top: 10px;
 }
 
 .navigation button {
@@ -119,7 +131,7 @@ footer {
   font-weight: bold;
   letter-spacing: 3px;
 
-  margin-top: 40px;
+  margin-top: 30px;
 }
 
 .guide-stage {
@@ -186,4 +198,24 @@ footer {
     width: 110px;
 }
 
+#back {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  z-index: 10;
+  pointer-events: auto;
 
+  background: #e94d9e;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#back:hover {
+  background: #bd3535;
+  transform: scale(1.05);
+}

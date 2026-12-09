@@ -1,3 +1,16 @@
+
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;              
+  background-color: #fbfdfc;
+  background-image:
+    linear-gradient(#cfeee6 1px, transparent 1px),
+    linear-gradient(90deg, #cfeee6 1px, transparent 1px);
+  background-size: 24px 24px;    
+}
+
+
 #Letsgo,
 #Letsgo {
     background: #e94d4d;
@@ -22,3 +35,26 @@
     top: 200pxpx;
     right: 120px;
 }
+
+#back {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    z-index: 10;
+    pointer-events: auto;
+
+    background: #e94d4d;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#back:hover {
+    background: #bd3535;
+    transform: scale(1.05);
+}
+
