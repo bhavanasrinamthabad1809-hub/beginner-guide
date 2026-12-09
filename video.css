@@ -10,8 +10,36 @@ html, body {
   background-size: 24px 24px;    
 }
 
+.video-row {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
 
-#Letsgo,
+.video {
+    border: none;
+    border-radius: 12px;
+}
+
+
+.go-side {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.dayone {
+    width: 150px;
+    height: auto;
+    margin-bottom: -28px;
+    position: relative;
+    z-index: 1;
+    pointer-events: none;
+}
+
+
 #Letsgo {
     background: #e94d4d;
     color: white;
@@ -23,18 +51,12 @@ html, body {
     transition: 0.3s;
 }
 
-#Letsgo:hover,
+
 #Letsgo:hover {
     background: #bd3535;
     transform: scale(1.05);
 }
 
-
-.dayone {
-    position: relative;
-    top: 200pxpx;
-    right: 120px;
-}
 
 #back {
     position: fixed;
