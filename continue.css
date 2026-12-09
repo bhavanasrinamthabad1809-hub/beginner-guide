@@ -1,5 +1,16 @@
 
 
+html, body {
+    margin: 0;
+    height: 100%;
+    overflow: hidden;
+    background-color: #fbfbfc;
+    background-image:
+    linear-gradient(#cfeee6 1px, transparent 1px),   
+    linear-gradient(90deg, #cfeee6 1px, transparent 1px);
+ background-size: 24px 24px; 
+}
+
 #ContinueButton,
 .ContinueButton {
     background: #e94d9e;
@@ -12,58 +23,81 @@
     transition: 0.3s;
 }
 
-#ContinueButton,
-.ContinueButton{
-  position: center;
-}
 
-
-
-#ContinueButton:hover,
 #ContinueButton:hover {
     background: #bd3535;
     transform: scale(1.05);
 }
 
 
-.continue-container {
-    min-height: 80vh;
 
+.continue-container {
+    position: relative;
+    z-index: 5;
+    min-height: 100vh;
     display: flex;
     flex-direction: column;
-
     justify-content: center;
     align-items: center;
-
     gap: 20px;
+    pointer-events: none;
+}
+
+.continue-container a,
+#ContinueButton {
+    pointer-events: auto;      
 }
 
 .dam {
     position: relative;
     top: 55px;
     left: 60px;
+    width: 200px;
+    height: auto;
 }
+
 
 .stickers {
-    position: absolute;
-    width: 150px;
-}
-.one {
-    top: 8%;
-    left: 3%;
-}
-
-.two {
-    top: 42%;
-    right: 8%;
+ position: fixed;
+ inset: 0;
+ z-index: 0;
+ pointer-events: none;
+ overflow: hidden;
 }
 
-.three {
-    bottom: 5%;
-    left: 15%;
+.stickers img {
+  position: absolute;
+  height: auto;
+  pointer-events: auto;
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.18));
+  transform: rotate(var(--r,0deg));
+  transition: transform 0.3s ease; 
 }
 
-.four {
-    bottom: 8%;
-    right: 4%;
+.nine      { top: -2%;    left: 12%;   width: 22%; --r: -4deg; }   
+.one       { top: -3%;    left: -2%;   width: 10%; --r: -10deg; }
+.two       { top: 1%;     left: 42%;   width: 9%;  --r: 6deg; }
+.three     { top: -2%;    left: 60%;   width: 11%; --r: -8deg; }
+.four      { top: 0%;     right: 6%;   width: 10%; --r: 10deg; }
+
+
+.five      { top: 18%;    right: -2%;  width: 9%;  --r: 8deg; }
+.seventh   { top: 38%;    right: -3%;  width: 10%; --r: -6deg; }
+.eight     { top: 58%;    right: -1%;  width: 9%;  --r: 12deg; }
+
+
+.tenth     { bottom: -3%; right: 4%;   width: 11%; --r: -5deg; }
+.eleventh  { bottom: -2%; right: 24%;  width: 9%;  --r: 9deg; }
+.sixth     { bottom: -4%; left: 38%;   width: 18%; --r: 0deg; }   
+.tweleve   { bottom: -2%; left: 22%;   width: 9%;  --r: -9deg; }
+.thriteen  { bottom: -3%; left: 4%;    width: 10%; --r: 7deg; }
+
+
+.fourteen  { top: 18%;    left: -3%;   width: 9%;  --r: 10deg; }
+.sixteen   { top: 38%;    left: -2%;   width: 10%; --r: -7deg; }
+.seventeen { top: 58%;    left: -3%;   width: 9%;  --r: 5deg; }
+
+.stickers img:hover {
+  transform: rotate(var(--r, 0deg)) scale(1.15);
+  filter: drop-shadow(0 8px 10px rgba(0, 0, 0, 0.3));
 }
