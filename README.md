@@ -41,32 +41,10 @@ A lot of other stuff.
 
 https://canva.link/1hozim75mr1uje8 
 
-##
 
+## inspo
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+i took lot of inspiration form hackclub ysws and hackclub magazine  
 
 
 ## demo link 
