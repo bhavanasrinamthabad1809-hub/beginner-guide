@@ -49,4 +49,4 @@ i took lot of inspiration form hackclub ysws and hackclub magazine
 
 ## approval 
 
-i am waiting for approval and feedback from gappies as they know much more about hack club then us 
+i am waiting for approval and feedback from gappies as they know much more about hack club then us so then i can share it welcome to hack club channel
