@@ -22,7 +22,7 @@ A lot of other stuff.
 
 ## slides 
 
-1) designed over 25 slides so that new hackclub teens can understand everything clearly from what is hack club to shipping projects how can they be the part of the in person events and how can they organise events ><
+1) designed over 25 slides so that new hackclub teens can understand everything clearly from what is hack club to shipping projects how can they be the part of the in person events and how can they organise events 
                       
 
 <img width="1818" height="868" alt="image" src="https://github.com/user-attachments/assets/2f91eee2-5c84-4fac-aa39-56be7cc8a7d0" />
@@ -30,7 +30,7 @@ A lot of other stuff.
 2) every website i mentioned has direct link attached to it in slides so you can check out easily .
 
 
-## what i used 
+## What i used 
 
  1) I used Canva to design all the slides
  2) used the art and stickers of hackclub
@@ -45,3 +45,7 @@ https://canva.link/1hozim75mr1uje8
 ## INSPO
 
 i took lot of inspiration form hackclub ysws and hackclub magazine  
+
+## approval 
+
+i am waiting for approval and feedback from gappies as they know much more about hack club then us 
