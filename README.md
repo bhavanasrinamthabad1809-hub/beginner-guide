@@ -1,9 +1,9 @@
 
 ## HACK CLUB 
 
-HACK IS A NON PROFIT ORGANSIATION WHICH FUNDS TEENS TO MAKE TECH STUFF SOFTWARE AND HARDWARE AND ALSO GIVES AMAZING PRIZED IPAD LAPTOP CAMERA MUCH MORE 
+HACK IS A NON PROFIT ORGANSIATION WHICH FUNDS TEENS TO MAKE TECH PROJECTS  SOFTWARE AND HARDWARE AND ALSO GIVES AMAZING PRIZES IPAD LAPTOP CAMERA MUCH MORE INTERNATIONAL EVENTS FOR FREE 
 
-##WHAT IS THIS PROJECT 
+## WHAT IS THIS PROJECT 
 
 This this project is about new hack clubbers who want to enter into Hack Club. What they need to know: when I was at the start, I just thought Hack Club is a thing where teens who are interested in tech make projects, and they go to hackathons, and that's it. But Hack Club is not just about that. It's  pretty huge. That's what I've thought.
 In order for people to know, Hack Club is not just about that, but much more than that, and so many more other things:
@@ -16,21 +16,28 @@ In order for people to know, Hack Club is not just about that, but much more tha
 - college applications
 - friendships
 - hanging out
-A lot of other stuff, .
+- clubs 
+A lot of other stuff.
+ pdf version and web version 
 
-##slides 
+## slides 
 
 designed over 25 slides so that new hackclub teens can understand everything clearly from what is hack club to shipping projects how can they be the part of the in person events and how can they organise events ><
                       
 
 <img width="1818" height="868" alt="image" src="https://github.com/user-attachments/assets/2f91eee2-5c84-4fac-aa39-56be7cc8a7d0" />
 
+
+
 ## what i used 
 
-I used Canva to design all the slides 
+ 1) I used Canva to design all the slides
+ 2) used the art and stickers of hackclub
+ 3) HTML, CSS,  JavaScript
 
 
 
+## 
 
 
 
