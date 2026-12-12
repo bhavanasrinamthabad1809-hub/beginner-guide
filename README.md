@@ -5,7 +5,8 @@ HACK IS A NON PROFIT ORGANSIATION WHICH FUNDS TEENS TO MAKE TECH PROJECTS  SOFTW
 
 ## WHAT IS THIS PROJECT 
 
-This this project is about new hack clubbers who want to enter into Hack Club. What they need to know: when I was at the start, I just thought Hack Club is a thing where teens who are interested in tech make projects, and they go to hackathons, and that's it. But Hack Club is not just about that. It's  pretty huge. That's what I've thought.
+This this project is about new hack clubbers who want to enter into Hack Club. What they need to know: when I was at the start, I just thought Hack Club is a thing where teens who are interested in tech make projects, and they go to hackathons, and that's it. But Hack Club is not just about that. It's  pretty huge. there must be alot of people like That's why i thought 
+of making this projec :-
 In order for people to know, Hack Club is not just about that, but much more than that, and so many more other things:
 - technical stuff
 - startup
